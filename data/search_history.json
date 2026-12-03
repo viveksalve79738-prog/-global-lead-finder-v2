@@ -1,0 +1,1361 @@
+{
+  "queries_completed": [
+    {
+      "key": "UK|D2C brand|0",
+      "at": "2026-12-03T14:14:09.585175+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|E-commerce store|1",
+      "at": "2026-12-03T14:14:15.763225+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Fashion & apparel|2",
+      "at": "2026-12-03T14:14:21.894547+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|UK|3",
+      "at": "2026-12-03T14:14:28.377378+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Home & lifestyle|4",
+      "at": "2026-12-03T14:14:36.730916+00:00",
+      "results": 1
+    },
+    {
+      "key": "USA|Food & beverage|5",
+      "at": "2026-12-03T14:14:44.784902+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|D2C brand|0",
+      "at": "2026-12-03T14:14:50.966619+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|USA|7",
+      "at": "2026-12-03T14:14:51.435933+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Fashion & apparel|2",
+      "at": "2026-12-03T14:14:59.828732+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|Beauty & personal care|3",
+      "at": "2026-12-03T14:15:06.193502+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Home & lifestyle|4",
+      "at": "2026-12-03T14:15:12.382570+00:00",
+      "results": 1
+    },
+    {
+      "key": "platform|India|11",
+      "at": "2026-12-03T14:15:18.863111+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|D2C brand|0",
+      "at": "2026-12-03T14:15:26.591326+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|E-commerce store|1",
+      "at": "2026-12-03T14:15:32.330122+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Fashion & apparel|2",
+      "at": "2026-12-03T14:15:38.155153+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|UK|15",
+      "at": "2026-12-03T14:15:44.518360+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Home & lifestyle|4",
+      "at": "2026-12-03T14:15:52.748025+00:00",
+      "results": 1
+    },
+    {
+      "key": "USA|Food & beverage|5",
+      "at": "2026-12-03T14:15:58.641068+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|D2C brand|0",
+      "at": "2026-12-03T14:16:04.499010+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|USA|19",
+      "at": "2026-12-03T14:16:10.860627+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Fashion & apparel|2",
+      "at": "2026-12-03T14:16:18.662806+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|Beauty & personal care|3",
+      "at": "2026-12-03T14:16:24.440202+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Home & lifestyle|4",
+      "at": "2026-12-03T14:16:30.243901+00:00",
+      "results": 1
+    },
+    {
+      "key": "platform|India|23",
+      "at": "2026-12-03T14:16:36.811931+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|D2C brand|0",
+      "at": "2026-12-03T14:16:44.929220+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|E-commerce store|1",
+      "at": "2026-12-03T14:16:51.526704+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Fashion & apparel|2",
+      "at": "2026-12-03T14:16:57.556446+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|UK|27",
+      "at": "2026-12-03T14:16:59.111806+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Home & lifestyle|4",
+      "at": "2026-12-03T14:17:07.335607+00:00",
+      "results": 1
+    },
+    {
+      "key": "USA|Food & beverage|5",
+      "at": "2026-12-03T14:17:13.949958+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|D2C brand|0",
+      "at": "2026-12-03T14:17:20.457981+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|USA|31",
+      "at": "2026-12-03T14:17:26.680780+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Fashion & apparel|2",
+      "at": "2026-12-03T14:17:34.774539+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|Beauty & personal care|3",
+      "at": "2026-12-03T14:17:40.872040+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Home & lifestyle|4",
+      "at": "2026-12-03T14:17:47.140132+00:00",
+      "results": 1
+    },
+    {
+      "key": "platform|India|35",
+      "at": "2026-12-03T14:17:53.635236+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|D2C brand|0",
+      "at": "2026-12-03T14:18:01.478736+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|E-commerce store|1",
+      "at": "2026-12-03T14:18:08.247567+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Fashion & apparel|2",
+      "at": "2026-12-03T14:18:14.026347+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|UK|39",
+      "at": "2026-12-03T14:18:20.115871+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Home & lifestyle|4",
+      "at": "2026-12-03T14:18:27.922822+00:00",
+      "results": 1
+    },
+    {
+      "key": "USA|Food & beverage|5",
+      "at": "2026-12-03T14:18:33.773077+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|D2C brand|0",
+      "at": "2026-12-03T14:18:39.937906+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|USA|43",
+      "at": "2026-12-03T14:18:46.279373+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Fashion & apparel|2",
+      "at": "2026-12-03T14:18:54.053462+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|Beauty & personal care|3",
+      "at": "2026-12-03T14:18:59.779780+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Home & lifestyle|4",
+      "at": "2026-12-03T14:19:05.596125+00:00",
+      "results": 1
+    },
+    {
+      "key": "platform|India|47",
+      "at": "2026-12-03T14:19:07.088010+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|D2C brand|0",
+      "at": "2026-12-03T14:19:15.163614+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|E-commerce store|1",
+      "at": "2026-12-03T14:19:21.412311+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Fashion & apparel|2",
+      "at": "2026-12-03T14:19:28.141762+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|UK|51",
+      "at": "2026-12-03T14:19:35.047960+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Home & lifestyle|4",
+      "at": "2026-12-03T14:19:43.992391+00:00",
+      "results": 1
+    },
+    {
+      "key": "USA|Food & beverage|5",
+      "at": "2026-12-03T14:19:45.076203+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|D2C brand|0",
+      "at": "2026-12-03T14:19:52.158832+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|USA|55",
+      "at": "2026-12-03T14:19:59.320960+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Fashion & apparel|2",
+      "at": "2026-12-03T14:20:08.368235+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|Beauty & personal care|3",
+      "at": "2026-12-03T14:20:14.975905+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Home & lifestyle|4",
+      "at": "2026-12-03T14:20:21.612673+00:00",
+      "results": 1
+    },
+    {
+      "key": "platform|India|59",
+      "at": "2026-12-03T14:20:28.210202+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|D2C brand|0",
+      "at": "2026-12-03T14:20:36.499205+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|E-commerce store|1",
+      "at": "2026-12-03T14:20:42.757472+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Fashion & apparel|2",
+      "at": "2026-12-03T14:20:48.991538+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|UK|63",
+      "at": "2026-12-03T14:20:55.869856+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Home & lifestyle|4",
+      "at": "2026-12-03T14:21:04.185692+00:00",
+      "results": 1
+    },
+    {
+      "key": "USA|Food & beverage|5",
+      "at": "2026-12-03T14:21:10.881926+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|D2C brand|0",
+      "at": "2026-12-03T14:21:17.168361+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|USA|67",
+      "at": "2026-12-03T14:21:18.121510+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Fashion & apparel|2",
+      "at": "2026-12-03T14:21:26.423136+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|Beauty & personal care|3",
+      "at": "2026-12-03T14:21:32.862010+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Home & lifestyle|4",
+      "at": "2026-12-03T14:21:39.195177+00:00",
+      "results": 1
+    },
+    {
+      "key": "platform|India|71",
+      "at": "2026-12-03T14:21:45.823830+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|D2C brand|0",
+      "at": "2026-12-03T14:21:54.452438+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|E-commerce store|1",
+      "at": "2026-12-03T14:22:01.434038+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Fashion & apparel|2",
+      "at": "2026-12-03T14:22:08.414443+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|UK|75",
+      "at": "2026-12-03T14:22:15.285483+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Home & lifestyle|4",
+      "at": "2026-12-03T14:22:24.349283+00:00",
+      "results": 1
+    },
+    {
+      "key": "USA|Food & beverage|5",
+      "at": "2026-12-03T14:22:30.663366+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|D2C brand|0",
+      "at": "2026-12-03T14:22:37.389243+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|USA|79",
+      "at": "2026-12-03T14:22:43.977955+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Fashion & apparel|2",
+      "at": "2026-12-03T14:22:52.121460+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|Beauty & personal care|3",
+      "at": "2026-12-03T14:23:08.450082+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Home & lifestyle|4",
+      "at": "2026-12-03T14:23:24.585499+00:00",
+      "results": 1
+    },
+    {
+      "key": "platform|India|83",
+      "at": "2026-12-03T14:23:40.880876+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|D2C brand|0",
+      "at": "2026-12-03T14:23:59.121835+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|E-commerce store|1",
+      "at": "2026-12-03T14:24:15.383948+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Fashion & apparel|2",
+      "at": "2026-12-03T14:24:31.686263+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|UK|87",
+      "at": "2026-12-03T14:24:42.149672+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Home & lifestyle|4",
+      "at": "2026-12-03T14:25:00.182449+00:00",
+      "results": 1
+    },
+    {
+      "key": "USA|Food & beverage|5",
+      "at": "2026-12-03T14:25:16.350366+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|D2C brand|0",
+      "at": "2026-12-03T14:25:32.401340+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|USA|91",
+      "at": "2026-12-03T14:25:48.622812+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Fashion & apparel|2",
+      "at": "2026-12-03T14:26:07.020061+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|Beauty & personal care|3",
+      "at": "2026-12-03T14:26:23.340988+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Home & lifestyle|4",
+      "at": "2026-12-03T14:26:39.545003+00:00",
+      "results": 1
+    },
+    {
+      "key": "platform|India|95",
+      "at": "2026-12-03T14:26:56.442004+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|D2C brand|0",
+      "at": "2026-12-03T14:27:09.040269+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|E-commerce store|1",
+      "at": "2026-12-03T14:27:25.333582+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Fashion & apparel|2",
+      "at": "2026-12-03T14:27:41.846713+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|UK|99",
+      "at": "2026-12-03T14:27:57.935719+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Home & lifestyle|4",
+      "at": "2026-12-03T14:28:16.290398+00:00",
+      "results": 1
+    },
+    {
+      "key": "USA|Food & beverage|5",
+      "at": "2026-12-03T14:28:32.353520+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|D2C brand|0",
+      "at": "2026-12-03T14:28:48.759427+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|USA|103",
+      "at": "2026-12-03T14:29:05.095403+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Fashion & apparel|2",
+      "at": "2026-12-03T14:29:23.439545+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|Beauty & personal care|3",
+      "at": "2026-12-03T14:29:39.609284+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Home & lifestyle|4",
+      "at": "2026-12-03T14:29:55.648962+00:00",
+      "results": 1
+    },
+    {
+      "key": "platform|India|107",
+      "at": "2026-12-03T14:30:07.394866+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|D2C brand|0",
+      "at": "2026-12-03T14:30:25.479105+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|E-commerce store|1",
+      "at": "2026-12-03T14:30:41.600093+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Fashion & apparel|2",
+      "at": "2026-12-03T14:30:58.073727+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|UK|111",
+      "at": "2026-12-03T14:31:14.596384+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Home & lifestyle|4",
+      "at": "2026-12-03T14:31:32.765956+00:00",
+      "results": 1
+    },
+    {
+      "key": "USA|Food & beverage|5",
+      "at": "2026-12-03T14:31:48.900374+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|D2C brand|0",
+      "at": "2026-12-03T14:32:05.617735+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|USA|115",
+      "at": "2026-12-03T14:32:22.994030+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Fashion & apparel|2",
+      "at": "2026-12-03T14:32:41.498390+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|Beauty & personal care|3",
+      "at": "2026-12-03T14:32:57.884784+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Home & lifestyle|4",
+      "at": "2026-12-03T14:33:14.018663+00:00",
+      "results": 1
+    },
+    {
+      "key": "platform|India|119",
+      "at": "2026-12-03T14:33:29.986262+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|D2C brand|0",
+      "at": "2026-12-03T14:33:48.060216+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|E-commerce store|1",
+      "at": "2026-12-03T14:34:04.154924+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Fashion & apparel|2",
+      "at": "2026-12-03T14:34:20.417905+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|UK|123",
+      "at": "2026-12-03T14:34:36.758630+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Home & lifestyle|4",
+      "at": "2026-12-03T14:34:54.924964+00:00",
+      "results": 1
+    },
+    {
+      "key": "USA|Food & beverage|5",
+      "at": "2026-12-03T14:35:11.102716+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|D2C brand|0",
+      "at": "2026-12-03T14:35:27.242512+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|USA|127",
+      "at": "2026-12-03T14:35:37.707603+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Fashion & apparel|2",
+      "at": "2026-12-03T14:35:55.785032+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|Beauty & personal care|3",
+      "at": "2026-12-03T14:36:11.837419+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Home & lifestyle|4",
+      "at": "2026-12-03T14:36:28.082661+00:00",
+      "results": 1
+    },
+    {
+      "key": "platform|India|131",
+      "at": "2026-12-03T14:36:44.531704+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|D2C brand|0",
+      "at": "2026-12-03T14:37:02.846465+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|E-commerce store|1",
+      "at": "2026-12-03T14:37:19.080924+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Fashion & apparel|2",
+      "at": "2026-12-03T14:37:35.282144+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|UK|135",
+      "at": "2026-12-03T14:37:51.503201+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Home & lifestyle|4",
+      "at": "2026-12-03T14:38:09.727119+00:00",
+      "results": 1
+    },
+    {
+      "key": "USA|Food & beverage|5",
+      "at": "2026-12-03T14:38:25.928799+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|D2C brand|0",
+      "at": "2026-12-03T14:38:42.344708+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|USA|139",
+      "at": "2026-12-03T14:38:58.382337+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Fashion & apparel|2",
+      "at": "2026-12-03T14:39:16.533613+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|Beauty & personal care|3",
+      "at": "2026-12-03T14:39:32.880055+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Home & lifestyle|4",
+      "at": "2026-12-03T14:39:49.145334+00:00",
+      "results": 1
+    },
+    {
+      "key": "platform|India|143",
+      "at": "2026-12-03T14:40:05.505463+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|D2C brand|0",
+      "at": "2026-12-03T14:40:23.685169+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|E-commerce store|1",
+      "at": "2026-12-03T14:40:39.778411+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Fashion & apparel|2",
+      "at": "2026-12-03T14:40:56.033291+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|UK|147",
+      "at": "2026-12-03T14:41:06.457966+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Home & lifestyle|4",
+      "at": "2026-12-03T14:41:24.668250+00:00",
+      "results": 1
+    },
+    {
+      "key": "USA|Food & beverage|5",
+      "at": "2026-12-03T14:41:41.372822+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|D2C brand|0",
+      "at": "2026-12-03T14:41:57.818090+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|USA|151",
+      "at": "2026-12-03T14:42:14.032534+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Fashion & apparel|2",
+      "at": "2026-12-03T14:42:32.201195+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|Beauty & personal care|3",
+      "at": "2026-12-03T14:42:48.506428+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Home & lifestyle|4",
+      "at": "2026-12-03T14:43:04.758763+00:00",
+      "results": 1
+    },
+    {
+      "key": "platform|India|155",
+      "at": "2026-12-03T14:43:21.047125+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|D2C brand|0",
+      "at": "2026-12-03T14:43:39.205324+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|E-commerce store|1",
+      "at": "2026-12-03T14:43:55.281731+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Fashion & apparel|2",
+      "at": "2026-12-03T14:44:11.465559+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|UK|159",
+      "at": "2026-12-03T14:44:27.530469+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Home & lifestyle|4",
+      "at": "2026-12-03T14:44:45.646147+00:00",
+      "results": 1
+    },
+    {
+      "key": "USA|Food & beverage|5",
+      "at": "2026-12-03T14:45:01.843477+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|D2C brand|0",
+      "at": "2026-12-03T14:45:17.958497+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|USA|163",
+      "at": "2026-12-03T14:45:34.279499+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Fashion & apparel|2",
+      "at": "2026-12-03T14:45:52.643283+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|Beauty & personal care|3",
+      "at": "2026-12-03T14:46:08.987702+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Home & lifestyle|4",
+      "at": "2026-12-03T14:46:25.157132+00:00",
+      "results": 1
+    },
+    {
+      "key": "platform|India|167",
+      "at": "2026-12-03T14:46:35.530081+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|D2C brand|0",
+      "at": "2026-12-03T14:46:53.594473+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|E-commerce store|1",
+      "at": "2026-12-03T14:47:09.715598+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Fashion & apparel|2",
+      "at": "2026-12-03T14:47:25.837594+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|UK|171",
+      "at": "2026-12-03T14:47:42.214897+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Home & lifestyle|4",
+      "at": "2026-12-03T14:48:00.478499+00:00",
+      "results": 1
+    },
+    {
+      "key": "USA|Food & beverage|5",
+      "at": "2026-12-03T14:48:16.615623+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|D2C brand|0",
+      "at": "2026-12-03T14:48:32.696918+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|USA|175",
+      "at": "2026-12-03T14:48:49.161806+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Fashion & apparel|2",
+      "at": "2026-12-03T14:49:07.201802+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|Beauty & personal care|3",
+      "at": "2026-12-03T14:49:23.371950+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Home & lifestyle|4",
+      "at": "2026-12-03T14:49:39.602116+00:00",
+      "results": 1
+    },
+    {
+      "key": "platform|India|179",
+      "at": "2026-12-03T14:49:55.809655+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|D2C brand|0",
+      "at": "2026-12-03T14:50:13.948707+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|E-commerce store|1",
+      "at": "2026-12-03T14:50:30.334355+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Fashion & apparel|2",
+      "at": "2026-12-03T14:50:46.592887+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|UK|183",
+      "at": "2026-12-03T14:51:02.960503+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Home & lifestyle|4",
+      "at": "2026-12-03T14:51:21.161305+00:00",
+      "results": 1
+    },
+    {
+      "key": "USA|Food & beverage|5",
+      "at": "2026-12-03T14:51:37.271282+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|D2C brand|0",
+      "at": "2026-12-03T14:51:53.902383+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|USA|187",
+      "at": "2026-12-03T14:52:04.380316+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Fashion & apparel|2",
+      "at": "2026-12-03T14:52:22.432900+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|Beauty & personal care|3",
+      "at": "2026-12-03T14:52:38.624899+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Home & lifestyle|4",
+      "at": "2026-12-03T14:52:54.763297+00:00",
+      "results": 1
+    },
+    {
+      "key": "platform|India|191",
+      "at": "2026-12-03T14:53:11.165662+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|D2C brand|0",
+      "at": "2026-12-03T14:53:29.502324+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|E-commerce store|1",
+      "at": "2026-12-03T14:53:45.688397+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Fashion & apparel|2",
+      "at": "2026-12-03T14:54:01.824043+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|UK|195",
+      "at": "2026-12-03T14:54:18.122824+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Home & lifestyle|4",
+      "at": "2026-12-03T14:54:36.289262+00:00",
+      "results": 1
+    },
+    {
+      "key": "USA|Food & beverage|5",
+      "at": "2026-12-03T14:54:52.599486+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|D2C brand|0",
+      "at": "2026-12-03T14:55:09.686411+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|USA|199",
+      "at": "2026-12-03T14:55:25.713906+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Fashion & apparel|2",
+      "at": "2026-12-03T14:55:44.218724+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|Beauty & personal care|3",
+      "at": "2026-12-03T14:56:00.542938+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Home & lifestyle|4",
+      "at": "2026-12-03T14:56:16.751414+00:00",
+      "results": 1
+    },
+    {
+      "key": "platform|India|203",
+      "at": "2026-12-03T14:56:32.960209+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|D2C brand|0",
+      "at": "2026-12-03T14:56:51.018005+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|E-commerce store|1",
+      "at": "2026-12-03T14:57:07.160371+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Fashion & apparel|2",
+      "at": "2026-12-03T14:57:23.334402+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|UK|207",
+      "at": "2026-12-03T14:57:33.704516+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Home & lifestyle|4",
+      "at": "2026-12-03T14:57:51.967600+00:00",
+      "results": 1
+    },
+    {
+      "key": "USA|Food & beverage|5",
+      "at": "2026-12-03T14:58:08.422792+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|D2C brand|0",
+      "at": "2026-12-03T14:58:24.575857+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|USA|211",
+      "at": "2026-12-03T14:58:40.891821+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Fashion & apparel|2",
+      "at": "2026-12-03T14:58:59.106858+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|Beauty & personal care|3",
+      "at": "2026-12-03T14:59:15.565538+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Home & lifestyle|4",
+      "at": "2026-12-03T14:59:31.744696+00:00",
+      "results": 1
+    },
+    {
+      "key": "platform|India|215",
+      "at": "2026-12-03T14:59:48.156856+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|D2C brand|0",
+      "at": "2026-12-03T15:00:06.375495+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|E-commerce store|1",
+      "at": "2026-12-03T15:00:22.599155+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Fashion & apparel|2",
+      "at": "2026-12-03T15:00:38.779356+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|UK|219",
+      "at": "2026-12-03T15:00:54.997085+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Home & lifestyle|4",
+      "at": "2026-12-03T15:01:13.508937+00:00",
+      "results": 1
+    },
+    {
+      "key": "USA|Food & beverage|5",
+      "at": "2026-12-03T15:01:30.727449+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|D2C brand|0",
+      "at": "2026-12-03T15:01:47.692717+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|USA|223",
+      "at": "2026-12-03T15:02:05.027239+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Fashion & apparel|2",
+      "at": "2026-12-03T15:02:23.346810+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|Beauty & personal care|3",
+      "at": "2026-12-03T15:02:39.469536+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Home & lifestyle|4",
+      "at": "2026-12-03T15:02:55.726442+00:00",
+      "results": 1
+    },
+    {
+      "key": "platform|India|227",
+      "at": "2026-12-03T15:03:07.247371+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|D2C brand|0",
+      "at": "2026-12-03T15:03:25.294376+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|E-commerce store|1",
+      "at": "2026-12-03T15:03:41.436574+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Fashion & apparel|2",
+      "at": "2026-12-03T15:03:57.793125+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|UK|231",
+      "at": "2026-12-03T15:04:14.201595+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Home & lifestyle|4",
+      "at": "2026-12-03T15:04:32.397650+00:00",
+      "results": 1
+    },
+    {
+      "key": "USA|Food & beverage|5",
+      "at": "2026-12-03T15:04:48.483439+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|D2C brand|0",
+      "at": "2026-12-03T15:05:04.569970+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|USA|235",
+      "at": "2026-12-03T15:05:20.882345+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Fashion & apparel|2",
+      "at": "2026-12-03T15:05:38.942814+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|Beauty & personal care|3",
+      "at": "2026-12-03T15:05:55.077647+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Home & lifestyle|4",
+      "at": "2026-12-03T15:06:11.492817+00:00",
+      "results": 1
+    },
+    {
+      "key": "platform|India|239",
+      "at": "2026-12-03T15:06:27.554915+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|D2C brand|0",
+      "at": "2026-12-03T15:06:45.766085+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|E-commerce store|1",
+      "at": "2026-12-03T15:07:01.888010+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Fashion & apparel|2",
+      "at": "2026-12-03T15:07:17.924276+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|UK|243",
+      "at": "2026-12-03T15:07:34.221971+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Home & lifestyle|4",
+      "at": "2026-12-03T15:07:52.228781+00:00",
+      "results": 1
+    },
+    {
+      "key": "USA|Food & beverage|5",
+      "at": "2026-12-03T15:08:08.569830+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|D2C brand|0",
+      "at": "2026-12-03T15:08:24.688450+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|USA|247",
+      "at": "2026-12-03T15:08:35.119193+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Fashion & apparel|2",
+      "at": "2026-12-03T15:08:53.218471+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|Beauty & personal care|3",
+      "at": "2026-12-03T15:09:09.830942+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Home & lifestyle|4",
+      "at": "2026-12-03T15:09:25.904288+00:00",
+      "results": 1
+    },
+    {
+      "key": "platform|India|251",
+      "at": "2026-12-03T15:09:41.945065+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|D2C brand|0",
+      "at": "2026-12-03T15:10:00.025944+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|E-commerce store|1",
+      "at": "2026-12-03T15:10:16.810001+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Fashion & apparel|2",
+      "at": "2026-12-03T15:10:32.885011+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|UK|255",
+      "at": "2026-12-03T15:10:49.204962+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Home & lifestyle|4",
+      "at": "2026-12-03T15:11:07.409143+00:00",
+      "results": 1
+    },
+    {
+      "key": "USA|Food & beverage|5",
+      "at": "2026-12-03T15:11:23.850043+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|D2C brand|0",
+      "at": "2026-12-03T15:11:40.209247+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|USA|259",
+      "at": "2026-12-03T15:11:56.567939+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|Fashion & apparel|2",
+      "at": "2026-12-03T15:12:14.668058+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|Beauty & personal care|3",
+      "at": "2026-12-03T15:12:30.801581+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Home & lifestyle|4",
+      "at": "2026-12-03T15:12:47.072854+00:00",
+      "results": 1
+    },
+    {
+      "key": "platform|India|263",
+      "at": "2026-12-03T15:13:03.388360+00:00",
+      "results": 0
+    },
+    {
+      "key": "UK|D2C brand|0",
+      "at": "2026-12-03T15:13:21.494616+00:00",
+      "results": 0
+    },
+    {
+      "key": "USA|E-commerce store|1",
+      "at": "2026-12-03T15:13:37.646128+00:00",
+      "results": 0
+    },
+    {
+      "key": "India|Fashion & apparel|2",
+      "at": "2026-12-03T15:13:53.702878+00:00",
+      "results": 0
+    },
+    {
+      "key": "platform|UK|267",
+      "at": "2026-12-03T15:14:05.257681+00:00",
+      "results": 0
+    }
+  ],
+  "source_failures": {
+    "search_cycle": 157
+  },
+  "last_run_utc": "2026-12-03T15:14:07.259386+00:00",
+  "total_searches": 268,
+  "last_run_new_leads": 0,
+  "last_run_country_counts": {
+    "UK": 0,
+    "USA": 0,
+    "India": 0
+  },
+  "last_run_target_quotas": {
+    "UK": 50,
+    "USA": 50,
+    "India": 50
+  },
+  "last_run_runtime_minutes": 60.07
+}
