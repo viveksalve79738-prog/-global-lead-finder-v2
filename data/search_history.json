@@ -1,156 +1,6 @@
 {
   "queries_completed": [
     {
-      "key": "platform|USA|211",
-      "at": "2026-12-04T05:29:19.996189+00:00",
-      "results": 0
-    },
-    {
-      "key": "UK|Fashion & apparel|2",
-      "at": "2026-12-04T05:29:38.705265+00:00",
-      "results": 0
-    },
-    {
-      "key": "USA|Beauty & personal care|3",
-      "at": "2026-12-04T05:29:55.457983+00:00",
-      "results": 0
-    },
-    {
-      "key": "India|Home & lifestyle|4",
-      "at": "2026-12-04T05:30:12.096193+00:00",
-      "results": 1
-    },
-    {
-      "key": "platform|India|215",
-      "at": "2026-12-04T05:30:29.045630+00:00",
-      "results": 0
-    },
-    {
-      "key": "UK|D2C brand|0",
-      "at": "2026-12-04T05:30:47.920773+00:00",
-      "results": 1
-    },
-    {
-      "key": "USA|E-commerce store|1",
-      "at": "2026-12-04T05:31:04.670727+00:00",
-      "results": 0
-    },
-    {
-      "key": "India|Fashion & apparel|2",
-      "at": "2026-12-04T05:31:21.644973+00:00",
-      "results": 0
-    },
-    {
-      "key": "platform|UK|219",
-      "at": "2026-12-04T05:31:38.554506+00:00",
-      "results": 0
-    },
-    {
-      "key": "UK|Home & lifestyle|4",
-      "at": "2026-12-04T05:31:57.331182+00:00",
-      "results": 1
-    },
-    {
-      "key": "USA|Food & beverage|5",
-      "at": "2026-12-04T05:32:13.980925+00:00",
-      "results": 0
-    },
-    {
-      "key": "India|D2C brand|0",
-      "at": "2026-12-04T05:32:24.551918+00:00",
-      "results": 1
-    },
-    {
-      "key": "platform|USA|223",
-      "at": "2026-12-04T05:32:41.335190+00:00",
-      "results": 0
-    },
-    {
-      "key": "UK|Fashion & apparel|2",
-      "at": "2026-12-04T05:32:59.906593+00:00",
-      "results": 0
-    },
-    {
-      "key": "USA|Beauty & personal care|3",
-      "at": "2026-12-04T05:33:16.542835+00:00",
-      "results": 0
-    },
-    {
-      "key": "India|Home & lifestyle|4",
-      "at": "2026-12-04T05:33:33.210721+00:00",
-      "results": 1
-    },
-    {
-      "key": "platform|India|227",
-      "at": "2026-12-04T05:33:43.755146+00:00",
-      "results": 0
-    },
-    {
-      "key": "UK|D2C brand|0",
-      "at": "2026-12-04T05:34:02.213349+00:00",
-      "results": 1
-    },
-    {
-      "key": "USA|E-commerce store|1",
-      "at": "2026-12-04T05:34:18.616916+00:00",
-      "results": 0
-    },
-    {
-      "key": "India|Fashion & apparel|2",
-      "at": "2026-12-04T05:34:35.299170+00:00",
-      "results": 0
-    },
-    {
-      "key": "platform|UK|231",
-      "at": "2026-12-04T05:34:51.863861+00:00",
-      "results": 0
-    },
-    {
-      "key": "UK|Home & lifestyle|4",
-      "at": "2026-12-04T05:35:10.303557+00:00",
-      "results": 1
-    },
-    {
-      "key": "USA|Food & beverage|5",
-      "at": "2026-12-04T05:35:27.053382+00:00",
-      "results": 0
-    },
-    {
-      "key": "India|D2C brand|0",
-      "at": "2026-12-04T05:35:43.863086+00:00",
-      "results": 0
-    },
-    {
-      "key": "platform|USA|235",
-      "at": "2026-12-04T05:36:00.671218+00:00",
-      "results": 0
-    },
-    {
-      "key": "UK|Fashion & apparel|2",
-      "at": "2026-12-04T05:36:19.600974+00:00",
-      "results": 0
-    },
-    {
-      "key": "USA|Beauty & personal care|3",
-      "at": "2026-12-04T05:36:36.291864+00:00",
-      "results": 0
-    },
-    {
-      "key": "India|Home & lifestyle|4",
-      "at": "2026-12-04T05:36:53.119747+00:00",
-      "results": 1
-    },
-    {
-      "key": "platform|India|239",
-      "at": "2026-12-04T05:37:09.613645+00:00",
-      "results": 0
-    },
-    {
-      "key": "UK|D2C brand|0",
-      "at": "2026-12-04T05:37:28.346720+00:00",
-      "results": 1
-    },
-    {
       "key": "USA|E-commerce store|1",
       "at": "2026-12-04T05:37:44.905152+00:00",
       "results": 0
@@ -3399,12 +3249,222 @@
       "at": "2026-12-18T04:11:30.946656+00:00",
       "results": 0,
       "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "UK",
+      "category": "D2C brand",
+      "at": "2026-12-19T09:28:17.727770+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "USA",
+      "category": "E-commerce store",
+      "at": "2026-12-19T09:28:20.773340+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "UK",
+      "category": "Home & lifestyle",
+      "at": "2026-12-19T09:28:23.822724+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "USA",
+      "category": "Fashion & accessories",
+      "at": "2026-12-19T09:28:26.872256+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "UK",
+      "category": "Beauty & personal care",
+      "at": "2026-12-19T09:28:29.917863+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "USA",
+      "category": "Food & beverage",
+      "at": "2026-12-19T09:28:32.969717+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "UK",
+      "category": "D2C brand",
+      "at": "2026-12-19T09:28:36.018874+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "USA",
+      "category": "E-commerce store",
+      "at": "2026-12-19T09:28:39.063042+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "UK",
+      "category": "Home & lifestyle",
+      "at": "2026-12-19T09:28:42.107595+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "USA",
+      "category": "Fashion & accessories",
+      "at": "2026-12-19T09:28:45.151473+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "UK",
+      "category": "Beauty & personal care",
+      "at": "2026-12-19T09:28:48.198387+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "USA",
+      "category": "Food & beverage",
+      "at": "2026-12-19T09:28:51.244399+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "UK",
+      "category": "D2C brand",
+      "at": "2026-12-19T09:28:54.287241+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "USA",
+      "category": "E-commerce store",
+      "at": "2026-12-19T09:28:57.332836+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "UK",
+      "category": "Home & lifestyle",
+      "at": "2026-12-19T09:29:00.376311+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "USA",
+      "category": "Fashion & accessories",
+      "at": "2026-12-19T09:29:03.423453+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "UK",
+      "category": "Beauty & personal care",
+      "at": "2026-12-19T09:29:06.468095+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "USA",
+      "category": "Food & beverage",
+      "at": "2026-12-19T09:29:09.509534+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "UK",
+      "category": "D2C brand",
+      "at": "2026-12-19T09:29:12.551362+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "USA",
+      "category": "E-commerce store",
+      "at": "2026-12-19T09:29:15.601552+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "UK",
+      "category": "Home & lifestyle",
+      "at": "2026-12-19T09:29:18.644304+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "USA",
+      "category": "Fashion & accessories",
+      "at": "2026-12-19T09:29:21.686083+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "UK",
+      "category": "Beauty & personal care",
+      "at": "2026-12-19T09:29:24.738082+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "USA",
+      "category": "Food & beverage",
+      "at": "2026-12-19T09:29:27.781227+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "UK",
+      "category": "D2C brand",
+      "at": "2026-12-19T09:29:30.826171+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "USA",
+      "category": "E-commerce store",
+      "at": "2026-12-19T09:29:33.870948+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "UK",
+      "category": "Home & lifestyle",
+      "at": "2026-12-19T09:29:36.913616+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "USA",
+      "category": "Fashion & accessories",
+      "at": "2026-12-19T09:29:39.957188+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "UK",
+      "category": "Beauty & personal care",
+      "at": "2026-12-19T09:29:43.001286+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
+    },
+    {
+      "country": "USA",
+      "category": "Food & beverage",
+      "at": "2026-12-19T09:29:46.054220+00:00",
+      "results": 0,
+      "source": "DuckDuckGo public web search"
     }
   ],
   "source_failures": {
     "search_cycle": 394
   },
-  "last_run_utc": "2026-12-18T04:11:33.950729+00:00",
+  "last_run_utc": "2026-12-19T09:29:49.061589+00:00",
   "total_searches": 801,
   "last_run_new_leads": 0,
   "last_run_country_counts": {
